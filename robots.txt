@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zuzukieduardomartinez7.github.io/sitemap.xml
