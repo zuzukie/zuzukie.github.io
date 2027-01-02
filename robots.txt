@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zuzukie.github.io/sitemap.xml
